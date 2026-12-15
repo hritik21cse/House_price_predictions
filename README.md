@@ -1,2 +1,3 @@
-Here we are detecting the house price based of diffrent feature like locality ,area_sq,no_of_bedroom.
-here we are use one hot encoding techique to handle the multicollinearty issue 
+## House Price Prediction Using Machine Learning
+
+This project focuses on predicting house prices based on various features, including **locality, area (sq. ft.), and number of bedrooms**. The dataset is preprocessed to make it suitable for machine learning algorithms. We use **One-Hot Encoding** to convert categorical data, such as locality, into numerical representations so that the model can interpret and process it effectively. We also use the `drop_first=True` parameter to avoid the dummy variable trap and reduce multicollinearity among encoded categorical features. Finally, these features are used to train a machine learning model that predicts house prices based on the given property characteristics.
